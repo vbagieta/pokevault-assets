@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-20T16:36:45.748032+00:00",
+  "generatedAt": "2026-12-20T17:30:16.502828+00:00",
   "baseUrl": "https://vbagieta.github.io/pokevault-assets",
   "eras": [
     {
@@ -52,14 +52,14 @@
       "cardsMapped": 1545,
       "sealedTotal": 22,
       "sealedMapped": 22,
-      "totalSizeBytes": 57078833,
+      "totalSizeBytes": 57888911,
       "parts": [
         {
           "id": "ME_JP",
           "file": "ME_JP.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/ME_JP.zip",
-          "sizeBytes": 57078833,
-          "sha256": "06d1880fd37362c5b3ba72293f82bf8f82e26caa33bec4fbc2361536559fb4d7",
+          "sizeBytes": 57888911,
+          "sha256": "79182d4578c19ec859496cdda24d2c13610b7ed97f984377074ad0c13051b357",
           "counts": {
             "sets": 10,
             "cardsTotal": 1548,
@@ -154,14 +154,14 @@
       "cardsMapped": 3881,
       "sealedTotal": 63,
       "sealedMapped": 60,
-      "totalSizeBytes": 171568285,
+      "totalSizeBytes": 171568280,
       "parts": [
         {
           "id": "SV_JP_P1",
           "file": "SV_JP_P1.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/SV_JP_P1.zip",
-          "sizeBytes": 90722935,
-          "sha256": "e41358ba619cd3100d2922050c176ee4781cd3edefd4a1d0be1a9e41b81ea5b4",
+          "sizeBytes": 90722945,
+          "sha256": "b83a2809ed0c05e448b1d094190238248a968b932b2a9a3e4cab484c73faafc5",
           "counts": {
             "sets": 15,
             "cardsTotal": 2369,
@@ -191,8 +191,8 @@
           "id": "SV_JP_P2",
           "file": "SV_JP_P2.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/SV_JP_P2.zip",
-          "sizeBytes": 80845350,
-          "sha256": "4e76fa34a47e7cad5ab7bc4a7cad01bfca6dddba7c6ef9b153c69fca0eb1bcbb",
+          "sizeBytes": 80845335,
+          "sha256": "db84cd02586b4cf4eaab07d377ae149ef35ac18dfd56d34506bbbe82d778a41b",
           "counts": {
             "sets": 12,
             "cardsTotal": 2206,
