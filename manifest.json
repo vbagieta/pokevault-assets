@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-20T16:36:45.748032+00:00",
+  "baseUrl": "https://vbagieta.github.io/pokevault-assets",
+  "eras": [
+    {
+      "id": "ME",
+      "name": "Mega Evolution",
+      "language": "en",
+      "setsCount": 11,
+      "cardsTotal": 1764,
+      "cardsMapped": 1764,
+      "sealedTotal": 246,
+      "sealedMapped": 161,
+      "totalSizeBytes": 71878045,
+      "parts": [
+        {
+          "id": "ME",
+          "file": "ME.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/ME.zip",
+          "sizeBytes": 71878045,
+          "sha256": "6adeb99f404838dec4daf0bdc8c3b36ad203f90c33aeb9a8fc03d76699642414",
+          "counts": {
+            "sets": 11,
+            "cardsTotal": 1764,
+            "cardsMapped": 1764,
+            "sealedTotal": 246,
+            "sealedMapped": 161
+          },
+          "sets": [
+            "ME01",
+            "ME02",
+            "ME03",
+            "ME04",
+            "ME05",
+            "ME06",
+            "ME30",
+            "ME30CC",
+            "MEAH",
+            "MEP",
+            "MEE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ME_JP",
+      "name": "Mega Evolution (JP)",
+      "language": "jp",
+      "setsCount": 10,
+      "cardsTotal": 1548,
+      "cardsMapped": 1545,
+      "sealedTotal": 22,
+      "sealedMapped": 22,
+      "totalSizeBytes": 57078833,
+      "parts": [
+        {
+          "id": "ME_JP",
+          "file": "ME_JP.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/ME_JP.zip",
+          "sizeBytes": 57078833,
+          "sha256": "06d1880fd37362c5b3ba72293f82bf8f82e26caa33bec4fbc2361536559fb4d7",
+          "counts": {
+            "sets": 10,
+            "cardsTotal": 1548,
+            "cardsMapped": 1545,
+            "sealedTotal": 22,
+            "sealedMapped": 22
+          },
+          "sets": [
+            "M1L",
+            "M1S",
+            "M2",
+            "M2A",
+            "M3",
+            "M4",
+            "M5",
+            "M6",
+            "M6A",
+            "M7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SV",
+      "name": "Scarlet & Violet",
+      "language": "en",
+      "setsCount": 18,
+      "cardsTotal": 4213,
+      "cardsMapped": 4208,
+      "sealedTotal": 448,
+      "sealedMapped": 275,
+      "totalSizeBytes": 165950723,
+      "parts": [
+        {
+          "id": "SV_P1",
+          "file": "SV_P1.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/SV_P1.zip",
+          "sizeBytes": 81156972,
+          "sha256": "085b80203d66899f57c87f5261ce99447c55f2c60c248e2390b69a1faa0663c2",
+          "counts": {
+            "sets": 9,
+            "cardsTotal": 2036,
+            "cardsMapped": 2036,
+            "sealedTotal": 264,
+            "sealedMapped": 158
+          },
+          "sets": [
+            "SV01",
+            "SV02",
+            "SV03",
+            "SV151",
+            "SV04",
+            "SVPAF",
+            "SV05",
+            "SV06",
+            "SVSFA"
+          ]
+        },
+        {
+          "id": "SV_P2",
+          "file": "SV_P2.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/SV_P2.zip",
+          "sizeBytes": 84793751,
+          "sha256": "c3e32c8de6c59111c7acd2d3677266dfcc840c030eaddbae2e03c1bc9c7a2f1b",
+          "counts": {
+            "sets": 9,
+            "cardsTotal": 2177,
+            "cardsMapped": 2172,
+            "sealedTotal": 184,
+            "sealedMapped": 117
+          },
+          "sets": [
+            "SV07",
+            "SV08",
+            "SVPRE",
+            "SV09",
+            "SV10",
+            "SVBLK",
+            "SVWHT",
+            "SVP",
+            "SVE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SV_JP",
+      "name": "Scarlet & Violet (JP)",
+      "language": "jp",
+      "setsCount": 27,
+      "cardsTotal": 4575,
+      "cardsMapped": 3881,
+      "sealedTotal": 63,
+      "sealedMapped": 60,
+      "totalSizeBytes": 171568285,
+      "parts": [
+        {
+          "id": "SV_JP_P1",
+          "file": "SV_JP_P1.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/SV_JP_P1.zip",
+          "sizeBytes": 90722935,
+          "sha256": "e41358ba619cd3100d2922050c176ee4781cd3edefd4a1d0be1a9e41b81ea5b4",
+          "counts": {
+            "sets": 15,
+            "cardsTotal": 2369,
+            "cardsMapped": 2245,
+            "sealedTotal": 33,
+            "sealedMapped": 32
+          },
+          "sets": [
+            "SV1S",
+            "SV1V",
+            "SV1A",
+            "SV2P",
+            "SV2D",
+            "SV2A",
+            "SV3",
+            "SV3A",
+            "SV4K",
+            "SV4M",
+            "SV4A",
+            "SV5K",
+            "SV5M",
+            "SV5A",
+            "SV6"
+          ]
+        },
+        {
+          "id": "SV_JP_P2",
+          "file": "SV_JP_P2.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/SV_JP_P2.zip",
+          "sizeBytes": 80845350,
+          "sha256": "4e76fa34a47e7cad5ab7bc4a7cad01bfca6dddba7c6ef9b153c69fca0eb1bcbb",
+          "counts": {
+            "sets": 12,
+            "cardsTotal": 2206,
+            "cardsMapped": 1636,
+            "sealedTotal": 30,
+            "sealedMapped": 28
+          },
+          "sets": [
+            "SV6A",
+            "SV7",
+            "SV7A",
+            "SV8",
+            "SV8A",
+            "SV9",
+            "SV9A",
+            "SV10_JP",
+            "SV11B",
+            "SV11W",
+            "SVP_JP",
+            "SVE_JP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SWSH",
+      "name": "Sword & Shield",
+      "language": "en",
+      "setsCount": 25,
+      "cardsTotal": 3727,
+      "cardsMapped": 3676,
+      "sealedTotal": 550,
+      "sealedMapped": 348,
+      "totalSizeBytes": 151718425,
+      "parts": [
+        {
+          "id": "SWSH_P1",
+          "file": "SWSH_P1.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/SWSH_P1.zip",
+          "sizeBytes": 73698239,
+          "sha256": "3e4c187b6539fcb45b54f724c0a72c668d1578a147dfe85585f0862e429066cc",
+          "counts": {
+            "sets": 12,
+            "cardsTotal": 1816,
+            "cardsMapped": 1807,
+            "sealedTotal": 303,
+            "sealedMapped": 200
+          },
+          "sets": [
+            "SWSH01",
+            "SWSH02",
+            "SWSH03",
+            "SWSHCPA",
+            "SWSH04",
+            "SWSHSHF",
+            "SWSHSHFSV",
+            "SWSH05",
+            "SWSH06",
+            "SWSH07",
+            "SWSHCEL",
+            "SWSHCELCC"
+          ]
+        },
+        {
+          "id": "SWSH_P2",
+          "file": "SWSH_P2.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/SWSH_P2.zip",
+          "sizeBytes": 78020186,
+          "sha256": "008c483ac8af2c49228ade2c8dd07b2243322d33f75f62e39a5a7487f292f078",
+          "counts": {
+            "sets": 13,
+            "cardsTotal": 1911,
+            "cardsMapped": 1869,
+            "sealedTotal": 247,
+            "sealedMapped": 148
+          },
+          "sets": [
+            "SWSH08",
+            "SWSH09",
+            "SWSH09TG",
+            "SWSH10",
+            "SWSH10TG",
+            "SWSHPGO",
+            "SWSH11",
+            "SWSH11TG",
+            "SWSH12",
+            "SWSH12TG",
+            "SWSHCRZ",
+            "SWSHCRZGG",
+            "SWSHP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SM",
+      "name": "Sun & Moon",
+      "language": "en",
+      "setsCount": 19,
+      "cardsTotal": 3062,
+      "cardsMapped": 2962,
+      "sealedTotal": 349,
+      "sealedMapped": 267,
+      "totalSizeBytes": 115207249,
+      "parts": [
+        {
+          "id": "SM_P1",
+          "file": "SM_P1.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/SM_P1.zip",
+          "sizeBytes": 59032455,
+          "sha256": "2c0817e0551da0ac458074b63ab5de490451e7dcf787475bc5eff49edb9b26bc",
+          "counts": {
+            "sets": 10,
+            "cardsTotal": 1528,
+            "cardsMapped": 1519,
+            "sealedTotal": 227,
+            "sealedMapped": 181
+          },
+          "sets": [
+            "SUM",
+            "GRI",
+            "BUS",
+            "SLG",
+            "CIN",
+            "UPR",
+            "FLI",
+            "CES",
+            "DRM",
+            "LOT"
+          ]
+        },
+        {
+          "id": "SM_P2",
+          "file": "SM_P2.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/SM_P2.zip",
+          "sizeBytes": 56174794,
+          "sha256": "07907402dc35cdab3d1c726a6886b7715220fdf09df12a168528ca1ec909dca3",
+          "counts": {
+            "sets": 9,
+            "cardsTotal": 1534,
+            "cardsMapped": 1443,
+            "sealedTotal": 122,
+            "sealedMapped": 86
+          },
+          "sets": [
+            "TEU",
+            "DET",
+            "UNB",
+            "UNM",
+            "HIF",
+            "HIFSV",
+            "CEC",
+            "SMP",
+            "SMAA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MCD",
+      "name": "McDonald's",
+      "language": "en",
+      "setsCount": 8,
+      "cardsTotal": 175,
+      "cardsMapped": 175,
+      "sealedTotal": 16,
+      "sealedMapped": 14,
+      "totalSizeBytes": 6814531,
+      "parts": [
+        {
+          "id": "MCD",
+          "file": "MCD.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/MCD.zip",
+          "sizeBytes": 6814531,
+          "sha256": "72919ac1ed0ddff48be660738368e15223b145f33a759140f499eeed3f2a6046",
+          "counts": {
+            "sets": 8,
+            "cardsTotal": 175,
+            "cardsMapped": 175,
+            "sealedTotal": 16,
+            "sealedMapped": 14
+          },
+          "sets": [
+            "MCD21",
+            "MCD22",
+            "MCD23",
+            "MCD24",
+            "MCD26",
+            "TOT22",
+            "TOT23",
+            "TOT24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MISC",
+      "name": "Miscellaneous Cards & Products",
+      "language": "en",
+      "setsCount": 1,
+      "cardsTotal": 610,
+      "cardsMapped": 3,
+      "sealedTotal": 639,
+      "sealedMapped": 233,
+      "totalSizeBytes": 43673956,
+      "parts": [
+        {
+          "id": "MISC",
+          "file": "MISC.zip",
+          "url": "https://vbagieta.github.io/pokevault-assets/MISC.zip",
+          "sizeBytes": 43673956,
+          "sha256": "bcfba3697c953dfc680344f21518fa2ad7b2c7b881a63f33facf455688ec3cc8",
+          "counts": {
+            "sets": 1,
+            "cardsTotal": 610,
+            "cardsMapped": 3,
+            "sealedTotal": 639,
+            "sealedMapped": 233
+          },
+          "sets": [
+            "MISC"
+          ]
+        }
+      ]
+    }
+  ]
+}
