@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-20T17:30:16.502828+00:00",
+  "generatedAt": "2026-12-30T13:03:13.358862+00:00",
   "baseUrl": "https://vbagieta.github.io/pokevault-assets",
   "eras": [
     {
@@ -12,14 +12,14 @@
       "cardsMapped": 1764,
       "sealedTotal": 246,
       "sealedMapped": 161,
-      "totalSizeBytes": 71878045,
+      "totalSizeBytes": 72825016,
       "parts": [
         {
           "id": "ME",
           "file": "ME.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/ME.zip",
-          "sizeBytes": 71878045,
-          "sha256": "6adeb99f404838dec4daf0bdc8c3b36ad203f90c33aeb9a8fc03d76699642414",
+          "sizeBytes": 72825016,
+          "sha256": "5637d214af8db5c7012aa04e371397b5a488b867196b474c4e11a80af4712064",
           "counts": {
             "sets": 11,
             "cardsTotal": 1764,
@@ -52,14 +52,14 @@
       "cardsMapped": 1545,
       "sealedTotal": 22,
       "sealedMapped": 22,
-      "totalSizeBytes": 57888911,
+      "totalSizeBytes": 57894641,
       "parts": [
         {
           "id": "ME_JP",
           "file": "ME_JP.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/ME_JP.zip",
-          "sizeBytes": 57888911,
-          "sha256": "79182d4578c19ec859496cdda24d2c13610b7ed97f984377074ad0c13051b357",
+          "sizeBytes": 57894641,
+          "sha256": "17969694188940a04294003d33a195a7d714b3ee596598d494c5e18c820c3ebc",
           "counts": {
             "sets": 10,
             "cardsTotal": 1548,
@@ -91,14 +91,14 @@
       "cardsMapped": 4208,
       "sealedTotal": 448,
       "sealedMapped": 275,
-      "totalSizeBytes": 165950723,
+      "totalSizeBytes": 165968000,
       "parts": [
         {
           "id": "SV_P1",
           "file": "SV_P1.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/SV_P1.zip",
-          "sizeBytes": 81156972,
-          "sha256": "085b80203d66899f57c87f5261ce99447c55f2c60c248e2390b69a1faa0663c2",
+          "sizeBytes": 81165298,
+          "sha256": "f51f1323269b991aeb159cf580ee5212797a9deb45bda656cd31643b4d9afb32",
           "counts": {
             "sets": 9,
             "cardsTotal": 2036,
@@ -122,8 +122,8 @@
           "id": "SV_P2",
           "file": "SV_P2.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/SV_P2.zip",
-          "sizeBytes": 84793751,
-          "sha256": "c3e32c8de6c59111c7acd2d3677266dfcc840c030eaddbae2e03c1bc9c7a2f1b",
+          "sizeBytes": 84802702,
+          "sha256": "bc9de898d7131db43acbbae3a780c2bb6348d803271c7f6870368208ef9b2f19",
           "counts": {
             "sets": 9,
             "cardsTotal": 2177,
@@ -154,14 +154,14 @@
       "cardsMapped": 3881,
       "sealedTotal": 63,
       "sealedMapped": 60,
-      "totalSizeBytes": 171568280,
+      "totalSizeBytes": 171585045,
       "parts": [
         {
           "id": "SV_JP_P1",
           "file": "SV_JP_P1.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/SV_JP_P1.zip",
-          "sizeBytes": 90722945,
-          "sha256": "b83a2809ed0c05e448b1d094190238248a968b932b2a9a3e4cab484c73faafc5",
+          "sizeBytes": 90731478,
+          "sha256": "a6b8744802eaa1aa676f0bbf3120578ece1e11bf8e0ec52d3057f437744e8265",
           "counts": {
             "sets": 15,
             "cardsTotal": 2369,
@@ -191,8 +191,8 @@
           "id": "SV_JP_P2",
           "file": "SV_JP_P2.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/SV_JP_P2.zip",
-          "sizeBytes": 80845335,
-          "sha256": "db84cd02586b4cf4eaab07d377ae149ef35ac18dfd56d34506bbbe82d778a41b",
+          "sizeBytes": 80853567,
+          "sha256": "552ac1ec3dddbde78ffabc19304fc15af13a0ac54c478dbfa0cfa27272d1e88c",
           "counts": {
             "sets": 12,
             "cardsTotal": 2206,
@@ -226,14 +226,14 @@
       "cardsMapped": 3676,
       "sealedTotal": 550,
       "sealedMapped": 348,
-      "totalSizeBytes": 151718425,
+      "totalSizeBytes": 151734241,
       "parts": [
         {
           "id": "SWSH_P1",
           "file": "SWSH_P1.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/SWSH_P1.zip",
-          "sizeBytes": 73698239,
-          "sha256": "3e4c187b6539fcb45b54f724c0a72c668d1578a147dfe85585f0862e429066cc",
+          "sizeBytes": 73705943,
+          "sha256": "56a329988ba9b582e7368c6b0ef63f242af9aef0f203ed57175b454cb5a3611f",
           "counts": {
             "sets": 12,
             "cardsTotal": 1816,
@@ -260,8 +260,8 @@
           "id": "SWSH_P2",
           "file": "SWSH_P2.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/SWSH_P2.zip",
-          "sizeBytes": 78020186,
-          "sha256": "008c483ac8af2c49228ade2c8dd07b2243322d33f75f62e39a5a7487f292f078",
+          "sizeBytes": 78028298,
+          "sha256": "4d7aa1ae2909a2871311526dbea461124e87e6c816cd74274a439e82444508e6",
           "counts": {
             "sets": 13,
             "cardsTotal": 1911,
@@ -296,14 +296,14 @@
       "cardsMapped": 2962,
       "sealedTotal": 349,
       "sealedMapped": 267,
-      "totalSizeBytes": 115207249,
+      "totalSizeBytes": 115219704,
       "parts": [
         {
           "id": "SM_P1",
           "file": "SM_P1.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/SM_P1.zip",
-          "sizeBytes": 59032455,
-          "sha256": "2c0817e0551da0ac458074b63ab5de490451e7dcf787475bc5eff49edb9b26bc",
+          "sizeBytes": 59038790,
+          "sha256": "0b79a501bb4215c68372492265e15f3f0e35cc84b5d13f39f426c5a5a41e8325",
           "counts": {
             "sets": 10,
             "cardsTotal": 1528,
@@ -328,8 +328,8 @@
           "id": "SM_P2",
           "file": "SM_P2.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/SM_P2.zip",
-          "sizeBytes": 56174794,
-          "sha256": "07907402dc35cdab3d1c726a6886b7715220fdf09df12a168528ca1ec909dca3",
+          "sizeBytes": 56180914,
+          "sha256": "3412a9c35bb00e0366ffa88b0bbb5105d936f9a17e24556eb4feb61a03b7afba",
           "counts": {
             "sets": 9,
             "cardsTotal": 1534,
@@ -360,14 +360,14 @@
       "cardsMapped": 175,
       "sealedTotal": 16,
       "sealedMapped": 14,
-      "totalSizeBytes": 6814531,
+      "totalSizeBytes": 6815369,
       "parts": [
         {
           "id": "MCD",
           "file": "MCD.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/MCD.zip",
-          "sizeBytes": 6814531,
-          "sha256": "72919ac1ed0ddff48be660738368e15223b145f33a759140f499eeed3f2a6046",
+          "sizeBytes": 6815369,
+          "sha256": "a1226a71d49a038f0e980b64dee941b182e97385f6d8d144d13765f0c221fd29",
           "counts": {
             "sets": 8,
             "cardsTotal": 175,
@@ -397,14 +397,14 @@
       "cardsMapped": 3,
       "sealedTotal": 639,
       "sealedMapped": 233,
-      "totalSizeBytes": 43673956,
+      "totalSizeBytes": 43679243,
       "parts": [
         {
           "id": "MISC",
           "file": "MISC.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/MISC.zip",
-          "sizeBytes": 43673956,
-          "sha256": "bcfba3697c953dfc680344f21518fa2ad7b2c7b881a63f33facf455688ec3cc8",
+          "sizeBytes": 43679243,
+          "sha256": "57a9a5df888b14d259ef5dff32f24c1437c11aa5e706f960e70dc9914da09164",
           "counts": {
             "sets": 1,
             "cardsTotal": 610,
