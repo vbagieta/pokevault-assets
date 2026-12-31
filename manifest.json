@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-30T13:03:13.358862+00:00",
+  "generatedAt": "2026-12-31T11:02:55.845935+00:00",
   "baseUrl": "https://vbagieta.github.io/pokevault-assets",
   "eras": [
     {
@@ -397,14 +397,14 @@
       "cardsMapped": 3,
       "sealedTotal": 639,
       "sealedMapped": 233,
-      "totalSizeBytes": 43679243,
+      "totalSizeBytes": 43686375,
       "parts": [
         {
           "id": "MISC",
           "file": "MISC.zip",
           "url": "https://vbagieta.github.io/pokevault-assets/MISC.zip",
-          "sizeBytes": 43679243,
-          "sha256": "57a9a5df888b14d259ef5dff32f24c1437c11aa5e706f960e70dc9914da09164",
+          "sizeBytes": 43686375,
+          "sha256": "0e77c8bb59393798a2542d794a403b8bfed59f8e7276f08e7e9f328c424538d2",
           "counts": {
             "sets": 1,
             "cardsTotal": 610,
